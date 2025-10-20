@@ -13,6 +13,8 @@
         - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/7da4fe47c8c72fb9723e57b57fbc51241dc15c89/apps/mealie/img/docker.png"> 
     3. In the **name** field enter: **mealie**
     4. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/mealie/mealie-docker-compose.yaml)
+        - Change **TZ:** to preferred timezone
+        - Change **BASE_URL:** to NAS IP address
     5. Click **Deploy** button
 4. Portainer installation
     1. Login to Portainer
@@ -21,5 +23,7 @@
     4. Click **+ Add stack** button
     5. In the **name** field enter: **mealie**
     6. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/mealie/mealie-docker-compose.yaml)
+        - Change **TZ:** to preferred timezone
+        - Change **BASE_URL:** to NAS IP address
     7. Click **Deploy the stack** button
 5. Go to [NAS IP]:9925/login and login using default login information shown on screen. Set username/email and password.
