@@ -1,4 +1,4 @@
-# Nginx Setup for UGREEN NAS
+# Nginx Setup for UGREEN NAS with UGOS
 [Official Mealie Proxy Manager Documentation](https://docs.mealie.io)
 
 ## Mealie Installation on UGREEN NAS with UGOS
