@@ -1,4 +1,4 @@
-# WireGuard Setup for UGREEN NAS
+# WireGuard Setup for UGREEN NAS with UGOS
 [Official WireGuard documentation](https://wg-easy.github.io/wg-easy/latest/)
 
 ## Requirements
@@ -7,7 +7,7 @@
     - **WARNING: Setting up without a reverse proxy poses security risks!**
 - Container manager (e.g., Docker or Portainer)
 
-## WireGuard Installation on UGREEN NAS
+## WireGuard Installation on UGREEN NAS with UGOS
 1. Go to App Center on UGOS and install Docker. Alternatively, you can install Portainer or other container management software.
 2. Create folders on NAS
     1. Go to Files app and navigate to docker folder
@@ -53,7 +53,7 @@ Change router settings (Disclaimer: Every router has slightly different settings
     - Click **New** button and **name** connection
     - Click on **QR code button** to generate QR code
 3. On mobile phone, click **+** icon in the upper right hand corner. Click **Create from QR code**. Allow phone to scan QR code to complete setup.
-4. After creating the connection, you can click on the connection and **Edit** to change **On-demand activation**. If you turn **Cellular** on, the VPN will automatically connect if your phone switches to cellular data.
+4. After creating the connection, you can click on the connection and **Edit** to change **On-demand activation**. If you turn **Cellular** on, the VPN will automatically connect if your phone switches to cellular data. You can also do the same for your home Wi-Fi network if you turn **Wi-Fi** on and select **Except these SSIDs** and enter the name of your home Wi-Fi network.
 5. Client set up is complete!
 
 ## WireGuard Client Setup (Desktop)
