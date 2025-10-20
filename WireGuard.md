@@ -32,7 +32,7 @@
 ## Router Setup
 Change router settings (Disclaimer: Every router has slightly different settings. These instructions are specific to my AT&T router: AT&T BGW320-500)
 1. Login to router
-2. Click **Firewall** tab, **NAT/Gaming** tab, then **Custom Services** button. Add the following information to add WireGuard as a custom service. **Global Port Range** and **Base Host Port** should both be **51820**. Protocol should be **UDP**. **Name** can be anything you want.
+2. Click **Firewall** tab, **NAT/Gaming** tab, then **Custom Services** button. Add the following information to add WireGuard as a custom service. **Global Port Range** and **Base Host Port** should both be **51820**. Protocol should be **UDP**. **Name** can be anything you want. Click **Add** button.
    - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/b735452d195e41e68f1a3d935e3ccae3fd7f4197/apps/wireguard/img/custom-service.png">
 3. Click **Return to NAT/Gaming** button. Select custom service you just created. **Needed by Device** field should be the **name of your NAS**.
    - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/b735452d195e41e68f1a3d935e3ccae3fd7f4197/apps/wireguard/img/app-hosting-entry.png">
