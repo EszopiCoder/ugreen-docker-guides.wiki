@@ -1,7 +1,7 @@
 # Nginx Setup for UGREEN NAS
 [Official Nginx Proxy Manager Documentation](https://nginxproxymanager.com/setup/)
 
-## Nginx Installation on UGREEN NAS
+## Nginx Installation on UGREEN NAS on UGOS
 1. Disable auto-redirect to port 80 and 443 in **Control Panel** under **Device Connection** and **Portal Settings**
     - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/b735452d195e41e68f1a3d935e3ccae3fd7f4197/apps/nginx/img/settings.png">
 2. Go to App Center on UGOS and install Docker. Alternatively, you can install Portainer or other container management software.
