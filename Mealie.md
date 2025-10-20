@@ -1,0 +1,25 @@
+# Nginx Setup for UGREEN NAS
+[Official Mealie Proxy Manager Documentation](https://docs.mealie.io)
+
+## Mealie Installation on UGREEN NAS with UGOS
+1. Go to App Center on UGOS and install Docker. Alternatively, you can install Portainer or other container management software.
+2. Create folders on NAS
+    1. Go to Files app and navigate to docker folder
+    2. Create a folder and name it **mealie**
+    3. Create two subfolders within **mealie** and name them: **data** and **db**
+3. Docker installation
+    1. Open Docker app
+    2. On the left hand side, click **Project** and click **Create** button
+        - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/7da4fe47c8c72fb9723e57b57fbc51241dc15c89/apps/mealie/img/docker.png"> 
+    3. In the **name** field enter: **mealie**
+    4. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/mealie/mealie-docker-compose.yaml)
+    5. Click **Deploy** button
+4. Portainer installation
+    1. Login to Portainer
+    2. On the left hand side, click **Home** then **Live connect**
+    3. On the left hand side, click **Stacks**
+    4. Click **+ Add stack** button
+    5. In the **name** field enter: **mealie**
+    6. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/mealie/mealie-docker-compose.yaml)
+    7. Click **Deploy the stack** button
+5. Go to [NAS IP]:9925/login and login using default login information shown on screen. Set username/email and password.
