@@ -1,5 +1,5 @@
 # Mealie Setup for UGREEN NAS with UGOS
-[Official Mealie Proxy Manager Documentation](https://docs.mealie.io)
+[Official Mealie Documentation](https://docs.mealie.io)
 
 ## Mealie Installation on UGREEN NAS with UGOS
 1. Go to App Center on UGOS and install Docker. Alternatively, you can install Portainer or other container management software.
