@@ -12,7 +12,7 @@
 2. Create folders on NAS
     1. Go to Files app and navigate to docker folder
     2. Create a folder and name it **wg-easy**
-    3. Create a subfolder within **wg-easy** and name it: **wireguard**
+    3. Create two subfolders within **wg-easy** and name them: **wireguard** and **modules**
 3. Docker installation
     1. Open Docker app
     2. On the left hand side, click **Project** and click **Create** button
