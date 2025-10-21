@@ -1,7 +1,7 @@
-# Lubelogger Setup for UGREEN NAS with UGOS
-[Official Lubelogger Documentation](https://docs.lubelogger.com)
+# LubeLogger Setup for UGREEN NAS with UGOS
+[Official LubeLogger Documentation](https://docs.lubelogger.com)
 
-## Lubelogger Installation on UGREEN NAS with UGOS
+## LubeLogger Installation on UGREEN NAS with UGOS
 1. Go to App Center on UGOS and install Docker. Alternatively, you can install Portainer or other container management software.
 2. Create folders on NAS
     1. Go to Files app and navigate to docker folder
@@ -22,4 +22,4 @@
     5. In the **name** field enter: **lubelogger**
     6. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/lubelogger/lubelogger-docker-compose.yaml)
     7. Click **Deploy the stack** button
-5. Go to [NAS IP]:8080 to start using Lubelogger
+5. Go to [NAS IP]:8080 to start using LubeLogger
