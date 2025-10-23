@@ -16,7 +16,6 @@
         - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/b735452d195e41e68f1a3d935e3ccae3fd7f4197/apps/nginx/img/docker.png"> 
     3. In the **name** field enter: **nginx**
     4. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/nginx/nginx-docker-compose.yaml)
-https://raw.githubusercontent.com/EszopiCoder/ugreen-docker-guides/refs/heads/main/apps/nginx/nginx-docker-compose.yaml
     5. Click **Deploy** button
 5. Portainer installation
     1. Login to Portainer
