@@ -16,7 +16,7 @@
         - To find PUID and PGID, open Docker app and on the left hand side, click **Project** and click **Create** button. The PUID and PGID should be located in the **Compose configuration** section
     2. Open Docker app
     3. On the left hand side, click **Project** and click **Create** button
-        - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/dc7c0b4a00b189d63395ddda1d2f07311b2218c7/apps/homepage/img/docker.png"> 
+        - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/img/docker.png"> 
     4. In the **name** field enter: **homepage**
     5. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/homepage/homepage-docker-compose.yaml)
         - You must modify **HOMEPAGE_ALLOWED_HOSTS:** in order to access the homepage. Add domain name, NAS IP and Tailscale IP (if using) as allowed hosts: [NAS IP]:3000,[Tailscale NAS IP]:3000
