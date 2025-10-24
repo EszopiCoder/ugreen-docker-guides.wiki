@@ -10,7 +10,7 @@
 3. Docker installation
     1. Open Docker app
     2. On the left hand side, click **Project** and click **Create** button
-        - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/7da4fe47c8c72fb9723e57b57fbc51241dc15c89/apps/mealie/img/docker.png"> 
+        - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/img/docker.png"> 
     3. In the **name** field enter: **mealie**
     4. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/mealie/mealie-docker-compose.yaml)
         - Change **TZ:** to preferred timezone
