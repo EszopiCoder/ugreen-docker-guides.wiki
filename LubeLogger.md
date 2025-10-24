@@ -10,7 +10,7 @@
 3. Docker installation
     1. Open Docker app
     2. On the left hand side, click **Project** and click **Create** button
-        - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/2c15bab94bf79c0e4d645c7c113bfc405d64747e/apps/lubelogger/img/docker.png"> 
+        - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/img/docker.png"> 
     3. In the **name** field enter: **lubelogger**
     4. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/lubelogger/lubelogger-docker-compose.yaml)
     5. Click **Deploy** button
