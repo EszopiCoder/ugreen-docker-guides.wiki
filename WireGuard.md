@@ -16,7 +16,7 @@
 3. Docker installation
     1. Open Docker app
     2. On the left hand side, click **Project** and click **Create** button
-        - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/b735452d195e41e68f1a3d935e3ccae3fd7f4197/apps/wireguard/img/docker.png"> 
+        - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/img/docker.png"> 
     3. In the **name** field enter: **wg-easy**
     4. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/wireguard/wg-easy-docker-compose.yaml)
     6. Click **Deploy** button
