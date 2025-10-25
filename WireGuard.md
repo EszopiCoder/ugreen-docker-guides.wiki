@@ -90,6 +90,6 @@ Perhaps ip6tables or your kernel needs to be upgraded.
 4. Type the following command `sudo su -` and hit **Enter/Return** button on your keyboard. You will be prompted again for your password.
 5. Type the following command `sudo modprobe wireguard` and hit **Enter/Return** button on your keyboard.
 6. Type the following command `sudo nano /etc/modules-load.d/modules.conf` and hit **Enter/Return** button on your keyboard.
-7. This will open the config file. Go to the bottom of the file and add line `wireguard`. On your keyboard, press Ctrl + X to exit and save. You can close Terminal or Command Prompt.
+7. This will open the config file. Go to the bottom of the file and add line `wireguard`. On your keyboard, press **Ctrl + X** to exit and save. You can close Terminal or Command Prompt.
 8. On UGOS, disable SSH (see step 1)
 9. Restart container in Docker on UGOS or in Portainer
