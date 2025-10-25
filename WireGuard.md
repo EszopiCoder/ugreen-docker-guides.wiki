@@ -45,6 +45,10 @@ Change router settings (Disclaimer: Every router has slightly different settings
    - To find NAS IP, go to **Control Panel** -> **Network** -> **Network connection**. If IP is not static, click **Edit** and change to **static**.
     - Note: If you did not set up a reverse proxy and did not uncomment the environment code in the yaml file, you will not be able to login
 3. Follow set up instructions. For host name, click the **Suggest** button and choose **[Public Router IP] - IPv4 - Public**. To find your public router IP, go to [https://whatismyipaddress.com](https://whatismyipaddress.com).
+    - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/wireguard/img/setup-1.png">
+    - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/wireguard/img/setup-2.png">
+    - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/wireguard/img/setup-3.png">
+    - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/wireguard/img/setup-4.png">
 
 ## WireGuard Client Setup (Mobile)
 1. Download WireGuard app on mobile device from app store
@@ -66,3 +70,26 @@ Change router settings (Disclaimer: Every router has slightly different settings
 4. After creating the connection, you can click on the connection and **Edit** to change **On-demand activation**. If you turn **Wi-Fi** on and select **Except these SSIDs** and enter the name of your home Wi-Fi network, the VPN will automatically connect if your computer switches to Wi-Fi that is not on your home network.
     - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/c39c21ff61377b2f9ea3984670bc953dd792d832/apps/wireguard/img/wireguard-desktop-ondemand.png">
 5. Client set up is complete!
+
+# Troubleshooting WireGuard
+
+## Module ip6_tables not found in directory
+This was the error I received after updating my UGOS and Docker app:
+```
+modprobe: FATAL: Module ip6_tables not found in directory /lib/modules/6.12.30+
+ip6tables v1.8.11 (legacy): can't initialize ip6tables table `nat': Table does not exist (do you need to insmod?)
+Perhaps ip6tables or your kernel needs to be upgraded.
+```
+
+### Solution [(Credit to u/killbeagle on Reddit)](https://www.reddit.com/r/UgreenNASync/comments/1lmax2a/latest_ugos_update_broke_wireguard_in_kernelspace/):
+1. On UGOS, go to Control Panel -> Terminal -> Enable SSH. Click **Apply** button.
+    - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/img/enable-ssh.png">
+2. On desktop, open Terminal (Mac) or Command Prompt (Windows) and type the following command `ssh [admin account name]@[NAS IP] -p22` and hit **Enter/Return** button on your keyboard.
+    - Example: `ssh administrator@192.168.1.1 -p22`
+3. You be prompted to enter the password for the admin account for your NAS. Type the password in and hit **Enter/Return** button on your keyboard. Note: You will not see anything being typed on screen.
+4. Type the following command `sudo su -` and hit **Enter/Return** button on your keyboard. You will be prompted again for your password.
+5. Type the following command `sudo modprobe wireguard` and hit **Enter/Return** button on your keyboard.
+6. Type the following command `sudo nano /etc/modules-load.d/modules.conf` and hit **Enter/Return** button on your keyboard.
+7. This will open the config file. Go to the bottom of the file and add line `wireguard`. On your keyboard, press Ctrl + X to exit and save. You can close Terminal or Command Prompt.
+8. On UGOS, disable SSH (see step 1)
+9. Restart container in Docker on UGOS or in Portainer
