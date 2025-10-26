@@ -10,7 +10,7 @@
 3. Create folders on NAS
     1. Go to Files app and navigate to docker folder
     2. Create a folder and name it **homepage**
-    3. Create a subfolder within **homepage** and name it: **config**
+    3. Create two subfolders within **homepage** and name them: **config** and **icons**
 4. Docker installation
     1. Add API keys, usernames, and passwords to .env file ([see sample file]()). Add .env file to /volume1/docker/homepage
         - To find PUID and PGID, open Docker app and on the left hand side, click **Project** and click **Create** button. The PUID and PGID should be located in the **Compose configuration** section
