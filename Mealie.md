@@ -13,7 +13,7 @@
         - <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/img/docker.png"> 
     3. In the **name** field enter: **mealie**
     4. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/mealie/mealie-docker-compose.yaml)
-        - Change **TZ:** to preferred timezone
+        - Change **TZ:** to preferred [timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
         - Change **BASE_URL:** to NAS IP address
     5. Click **Deploy** button
 4. Portainer installation
