@@ -12,7 +12,7 @@
     2. Create a folder and name it **homepage**
     3. Create two subfolders within **homepage** and name them: **config** and **icons**
 4. Docker installation
-    1. Add API keys, usernames, and passwords to .env file ([see sample file]()). Add .env file to /volume1/docker/homepage
+    1. Add API keys, usernames, and passwords to .env file ([see sample file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/homepage/.env)). Upload .env file to /volume1/docker/homepage
         - To find PUID and PGID, open Docker app and on the left hand side, click **Project** and click **Create** button. The PUID and PGID should be located in the **Compose configuration** section
     2. Open Docker app
     3. On the left hand side, click **Project** and click **Create** button
@@ -29,7 +29,7 @@
     5. In the **name** field enter: **homepage**
     6. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/homepage/homepage-docker-compose-portainer.yaml)
         - You must modify **HOMEPAGE_ALLOWED_HOSTS:** in order to access the homepage. Add domain name, NAS IP and Tailscale IP (if using) as allowed hosts: [NAS IP]:3000,[Tailscale NAS IP]:3000
-    7. Add API keys, usernames, and passwords to .env file ([see sample file]()). Upload .env file by clicking **Load variables from .env file**
+    7. Add API keys, usernames, and passwords to .env file ([see sample file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/homepage/.env)). Upload .env file by clicking **Load variables from .env file**
         - To find PUID and PGID, open Docker app and on the left hand side, click **Project** and click **Create** button. The PUID and PGID should be located in the **Compose configuration** section
     8. Click **Deploy the stack** button
 6. Go to [NAS IP]:3000 to view homepage
