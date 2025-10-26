@@ -1,5 +1,5 @@
 # Homepage Setup for UGREEN NAS with UGOS
-[Official Homepage Documentation](https://gethomepage.dev)
+[Official Homepage Documentation](https://gethomepage.dev/installation/docker/)
 
 ## Sample Homepage
 <img src="https://github.com/EszopiCoder/ugreen-docker-guides/blob/d20e17684f6391cd4bdaac2d9cb4e4239c63f719/apps/homepage/img/homepage-example.png">
