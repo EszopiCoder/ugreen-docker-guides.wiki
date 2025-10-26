@@ -23,7 +23,7 @@
     4. Click **+ Add stack** button
     5. In the **name** field enter: **mealie**
     6. In the **compose configuration** field, paste the following [yaml file](https://github.com/EszopiCoder/ugreen-docker-guides/blob/main/apps/mealie/mealie-docker-compose.yaml)
-        - Change **TZ:** to preferred timezone
+        - Change **TZ:** to preferred [timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
         - Change **BASE_URL:** to NAS IP address
     7. Click **Deploy the stack** button
 5. Go to [NAS IP]:9925/login and login using default login information shown on screen. Set username/email and password.
