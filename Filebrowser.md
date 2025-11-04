@@ -34,7 +34,7 @@
     - Example: `ssh administrator@192.168.1.1 -p22`
 3. You be prompted to enter the password for the admin account for your NAS. Type the password in and hit **Enter/Return** button on your keyboard. Note: You will not see anything being typed on screen.
 4. Type the following command `sudo su -` and hit **Enter/Return** button on your keyboard. You will be prompted again for your password.
-5. Type the following command `cd volume1/docker/filebrowser/database` and hit **Enter/Return** button on your keyboard.
+5. Type the following command `cd /volume1/docker/filebrowser/database` and hit **Enter/Return** button on your keyboard.
 6. Type the following command `touch filebrowser.db` and hit **Enter/Return** button on your keyboard.
 7. Type the following command `ls` and hit **Enter/Return** button on your keyboard. You should see the filebrowser.db file you created.
 8. On UGOS, disable SSH (see step 1)
