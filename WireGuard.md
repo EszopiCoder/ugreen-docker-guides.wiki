@@ -73,8 +73,10 @@ Change router settings (Disclaimer: Every router has slightly different settings
 
 # Troubleshooting WireGuard
 
+- [Official WireGuard Troubleshooting FAQ](https://wg-easy.github.io/wg-easy/v15.1/faq/)
+
 ## Module ip6_tables not found in directory
-This was the error I received after updating my UGOS and Docker app:
+This was the error I received after updating UGOS, Docker app, or restarting the NAS:
 ```
 modprobe: FATAL: Module ip6_tables not found in directory /lib/modules/6.12.30+
 ip6tables v1.8.11 (legacy): can't initialize ip6tables table `nat': Table does not exist (do you need to insmod?)
@@ -89,7 +91,7 @@ Perhaps ip6tables or your kernel needs to be upgraded.
 3. You be prompted to enter the password for the admin account for your NAS. Type the password in and hit **Enter/Return** button on your keyboard. Note: You will not see anything being typed on screen.
 4. Type the following command `sudo su -` and hit **Enter/Return** button on your keyboard. You will be prompted again for your password.
 5. Type the following command `sudo modprobe wireguard` and hit **Enter/Return** button on your keyboard.
-6. Type the following command `sudo nano /etc/modules-load.d/modules.conf` and hit **Enter/Return** button on your keyboard.
-7. This will open the config file. Go to the bottom of the file and add line `wireguard`. On your keyboard, press **Ctrl + X** to exit and save. You can close Terminal or Command Prompt.
-8. On UGOS, disable SSH (see step 1)
-9. Restart container in Docker on UGOS or in Portainer
+6. Type the following command `sudo nano /etc/modules-load.d/modules.conf` and hit **Enter/Return** button on your keyboard. This will open the config file. Go to the bottom of the file and add line `wireguard`. On your keyboard, press **Ctrl + X** to exit and save. You can close Terminal or Command Prompt.
+    - Alternatively, you can use the following command: `echo "wireguard" | sudo tee -a /etc/modules`
+7. On UGOS, disable SSH (see step 1)
+8. Restart container in Docker on UGOS or in Portainer
